@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprende qué son los gastos imprevistos y cómo prepararte para afrontarlos.">
+  <title>Gastos imprevistos | Educación financiera</title>
+  <style>
+    :root{--navy:#10233f;--blue:#2563eb;--mint:#b8f3dc;--ink:#17243a;--muted:#617087;--paper:#f5f8fc;--white:#fff;--line:#e5ebf3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;color:var(--navy);font-size:1.15rem;letter-spacing:.3px}.brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:22px;font-size:.92rem;color:#526078}.navlinks a:hover{color:var(--blue)}
+    .hero{background:linear-gradient(120deg,#10233f,#174a77);color:#fff;padding:78px 0 72px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}
+    .eyebrow{color:var(--mint);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.05;margin:15px 0 20px;letter-spacing:-2px}
+    .hero p{font-size:1.12rem;color:#d9e7f5;max-width:590px}.btn{display:inline-block;border:0;border-radius:12px;padding:13px 20px;font-weight:700;background:var(--mint);color:#10233f;margin-top:14px;cursor:pointer}
+    .hero-art{background:#fff;border-radius:28px;padding:25px;color:var(--navy);box-shadow:0 25px 60px #06152b55;transform:rotate(2deg)}
+    .receipt{border:2px dashed #cbd5e1;border-radius:18px;padding:20px}.receipt small{color:#64748b}.receipt strong{font-size:2rem;display:block;margin:8px 0}.receipt .bad{color:#dc5b55}.receipt .good{color:#13845d}
+    section{padding:68px 0}.section-tag{color:var(--blue);font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:1.3px}
+    h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;color:var(--navy);margin:8px 0 14px}.lead{color:var(--muted);max-width:720px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 25px #1b355008}
+    .icon{width:44px;height:44px;border-radius:13px;background:#eaf1ff;display:grid;place-items:center;font-size:1.35rem;margin-bottom:12px}
+    .card h3{margin:5px 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.96rem}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .list{padding:0;list-style:none}.list li{padding:12px 0;border-bottom:1px solid var(--line);color:#42516a}.list b{color:var(--navy)}
+    .highlight{background:#eaf7f2;border-radius:22px;padding:28px}.highlight h3{color:#126348;margin-top:0}
+    .steps{counter-reset:step}.step{display:flex;gap:15px;margin:18px 0}.num{flex:0 0 36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}
+    .tool{background:var(--navy);color:#fff;border-radius:24px;padding:30px;margin-top:28px}.tool h3{font-size:1.45rem;margin:0 0 8px}.tool p{color:#d1deed}
+    .calc-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.calc-row input{flex:1;min-width:180px;padding:14px;border-radius:10px;border:1px solid #cbd5e1;font-size:1rem}
+    .calc-row button{border:0;border-radius:10px;background:var(--mint);color:var(--navy);font-weight:800;padding:14px 20px;cursor:pointer}
+    #result{font-weight:700;margin-top:15px;color:var(--mint);min-height:28px}
+    .quiz{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:25px}.quiz button{display:block;width:100%;text-align:left;background:#f4f7fb;border:1px solid var(--line);border-radius:10px;padding:12px;margin:9px 0;cursor:pointer}.quiz button:hover{border-color:var(--blue)}
+    #quiz-result{font-weight:700;color:var(--blue);margin-top:12px}
+    footer{background:#0b1a30;color:#cbd7e6;padding:30px 0;text-align:center;font-size:.9rem}
+    @media(max-width:760px){.hero-grid,.split{grid-template-columns:1fr}.hero{padding:55px 0}.hero-art{max-width:440px}.cards{grid-template-columns:1fr}.navlinks{gap:10px;font-size:.78rem}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}nav{height:62px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#inicio">PIENSA<span>+</span></a>
+    <div class="navlinks"><a href="#tema">El problema</a><a href="#consejos">Consejos</a><a href="#herramientas">Calculadora</a><a href="#test">Mini test</a></div>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Educación financiera para todos</div>
+        <h1>¿Estás preparado<br>para lo inesperado?</h1>
+        <p>Los gastos imprevistos pueden aparecer en cualquier momento. Aprende a organizar tu dinero y crear un fondo de emergencia para estar mejor preparado.</p>
+        <a class="btn" href="#tema">Quiero aprender ↓</a>
+      </div>
+      <div class="hero-art">
+        <div class="receipt">
+          <small>EJEMPLO DE GASTO IMPREVISTO</small>
+          <div>Reparación urgente <span style="float:right">S/ 80</span></div>
+          <div>Medicinas <span style="float:right">S/ 35</span></div>
+          <div>Movilidad de emergencia <span style="float:right">S/ 15</span></div>
+          <hr style="border:0;border-top:1px dashed #cbd5e1;margin:16px 0">
+          <small>Total de gastos inesperados</small>
+          <strong class="bad">S/ 55.00</strong>
+          <small class="good">Un fondo de emergencia puede ayudarte a cubrir estos gastos.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tema">
+    <div class="wrap">
+      <div class="section-tag">01 · Comprender</div>
+      <h2>¿Qué son los gastos imprevistos?</h2>
+      <p class="lead">Son gastos que surgen de forma inesperada y que no estaban incluidos en nuestro presupuesto. Pueden ocurrir por una emergencia, una reparación urgente o una situación que requiere dinero de inmediato.</p>
+      <div class="cards">
+        <article class="card"><div class="icon">🛍️</div><h3>Situación inesperada</h3><p>Aparece una necesidad urgente que no habías previsto en tu presupuesto.</p></article>
+        <article class="card"><div class="icon">⚡</div><h3>Necesidad urgente</h3><p>Debes resolver el problema y encontrar cómo cubrir el costo sin desordenar tus finanzas.</p></article>
+        <article class="card"><div class="icon">💭</div><h3>Fuera del presupuesto</h3><p>El gasto no estaba planificado y puede afectar el dinero destinado a otras necesidades.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff">
+    <div class="wrap split">
+      <div>
+        <div class="section-tag">02 · Identificar</div>
+        <h2>¿Por qué ocurren los gastos imprevistos?</h2>
+        <p class="lead">No siempre podemos anticipar lo que sucederá. Algunas situaciones aparecen de repente y requieren una respuesta económica.</p>
+        <ul class="list">
+          <li><b>Emergencias de salud:</b> una consulta, medicamentos o atención inesperada.</li>
+          <li><b>Reparaciones:</b> arreglos urgentes en casa, bicicleta o electrodomésticos.</li>
+          <li><b>Situaciones familiares:</b> un traslado urgente o una necesidad de un familiar.</li>
+          <li><b>Accidentes o daños:</b> situaciones que requieren atención y dinero no previsto.</li>
+        </ul>
+      </div>
+      <div class="highlight">
+        <h3>¿Qué consecuencias pueden tener?</h3>
+        <p>Si no tenemos dinero reservado, un gasto inesperado puede obligarnos a usar ahorros destinados a otras metas o pedir dinero prestado.</p>
+        <div class="step"><div class="num">1</div><div><b>Ahorros insuficientes</b><br><span>Puede ser difícil cubrir el gasto sin afectar otras necesidades.</span></div></div>
+        <div class="step"><div class="num">2</div><div><b>Desorden del presupuesto</b><br><span>Debemos reorganizar el dinero que teníamos destinado a otros pagos.</span></div></div>
+        <div class="step"><div class="num">3</div><div><b>Endeudamiento</b><br><span>Si no contamos con reservas, podríamos necesitar pedir dinero prestado.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="consejos">
+    <div class="wrap">
+      <div class="section-tag">03 · Actuar</div>
+      <h2>5 formas de prepararte para gastos imprevistos</h2>
+      <p class="lead">La preparación y la organización pueden ayudarte a enfrentar situaciones inesperadas.</p>
+      <div class="cards">
+        <article class="card"><div class="icon">⏳</div><h3>Crea un fondo de emergencia</h3><p>Guarda poco a poco una cantidad de dinero solo para situaciones urgentes.</p></article>
+        <article class="card"><div class="icon">📝</div><h3>Organiza tu presupuesto</h3><p>Registra tus ingresos y gastos para conocer cuánto puedes reservar.</p></article>
+        <article class="card"><div class="icon">🎯</div><h3>Empieza con una meta pequeña</h3><p>Ahorra una cantidad realista y aumenta el fondo cuando puedas.</p></article>
+        <article class="card"><div class="icon">💰</div><h3>Separa tus ahorros</h3><p>Mantén el fondo de emergencia separado del dinero para gustos o compras.</p></article>
+        <article class="card"><div class="icon">🔍</div><h3>Revisa tus gastos</h3><p>Identifica gastos que puedas reducir para fortalecer tu fondo.</p></article>
+        <article class="card"><div class="icon">🤔</div><h3>Prioriza lo urgente</h3><p>¿Es una emergencia? ¿Cuánto cuesta? ¿Cómo puedo cubrirlo sin endeudarme?</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="herramientas" style="background:#fff">
+    <div class="wrap">
+      <div class="section-tag">04 · Ponlo en práctica</div>
+      <h2>Calcula cuánto podrías reservar</h2>
+      <p class="lead">Escribe cuánto podrías guardar cada semana y descubre cuánto reunirías en un mes y en un año para tu fondo de emergencia.</p>
+      <div class="tool">
+        <h3>Construye tu fondo de emergencia</h3>
+        <p>Ingresa cuánto podrías ahorrar cada semana en soles (S/).</p>
+        <div class="calc-row"><input id="weekly" type="number" min="0" step="0.01" placeholder="Ejemplo: 15.00" aria-label="Ahorro semanal en soles"><button onclick="calculate()">Calcular ahorro</button></div>
+        <div id="result" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="test">
+    <div class="wrap">
+      <div class="section-tag">05 · Comprueba lo aprendido</div>
+      <h2>Mini test: ¿sabes cómo prepararte?</h2>
+      <p class="lead">Elige la respuesta que consideres correcta.</p>
+      <div class="quiz">
+        <h3>Si aparece un gasto urgente e inesperado, ¿qué sería lo más recomendable?</h3>
+        <button onclick="answer(false)">A. Usar todo el dinero destinado a tus necesidades.</button>
+        <button onclick="answer(true)">B. Usar un fondo de emergencia o reorganizar el presupuesto.</button>
+        <button onclick="answer(false)">C. Ignorar el gasto aunque sea necesario.</button>
+        <div id="quiz-result" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">PIENSA+ · Prepárate para los gastos imprevistos.<br>Prepararte hoy puede ayudarte mañana.</div></footer>
+<script>
+  function calculate(){
+    const value=Number(document.getElementById('weekly').value);
+    const result=document.getElementById('result');
+    if(!Number.isFinite(value)||value<0){result.textContent='Ingresa una cantidad válida mayor o igual a cero.';return;}
+    const month=value*4, year=value*52;
+    result.textContent=`Podrías reunir S/ ${month.toFixed(2)} en 4 semanas y S/ ${year.toFixed(2)} en un año. ¡Cada sol cuenta!`;
+  }
+  function answer(correct){
+    document.getElementById('quiz-result').textContent=correct
+      ?'¡Correcto! Un fondo de emergencia ayuda a afrontar gastos inesperados.'
+      :'Inténtalo otra vez. Lo mejor es prepararse y reservar dinero para situaciones urgentes.';
+  }
+</script>
+</body>
+</html>
